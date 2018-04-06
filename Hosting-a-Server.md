@@ -5,10 +5,12 @@ This guide will walk you through installing Docker, creating a folder for your s
 **Prerequisites**
 
 SQL Server 2017 ([Install Guide](https://github.com/zunath/Freescape_JVM/wiki/Installing-SQL-Server))
+
 Windows 10 Pro (The "Home" edition will not work!)
+
 or a Linux (Debian-based) OS
 
-Note: You might be able to use other OS's but they aren't officially supported.
+_Note:_ You might be able to use other OS's but they aren't officially supported.
 
 **Install Docker**
 
@@ -66,28 +68,49 @@ Once CZS.jar has been compiled you simply need to copy it to your "jvm" folder a
 The final step is to run the server using the script you copied and configured earlier. If all goes well, you should see something like this in the cmd (Windows) or terminal (Linux) window:
 
 > I [04:43:19] [Internal.cpp:121] NWNX_JVM: We're up.
+
 > I [04:43:19] [NWNXCore.cpp:222] NWNX_Core: Loaded plugin 4 (JVM) v1 by niv.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_Metrics_InfluxDB due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:222] NWNX_Core: Loaded plugin 5 (Object) v1 by various / sherincall.
+
 > I [04:43:19] [NWNXCore.cpp:222] NWNX_Core: Loaded plugin 6 (Player) v1 by various / sherincall.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_Profiler due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_Redis due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_Ruby due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_SQL due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_ServerLogRedirector due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_ThreadWatchdog due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_Time due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:213] NWNX_Core: Skipping plugin NWNX_Tracking due to configuration.
+
 > I [04:43:19] [NWNXCore.cpp:222] NWNX_Core: Loaded plugin 7 (Weapon) v1 by Bhaal.
+
 > Working Directory For Game Install Is: /nwn/data
+
 > Working Directory For Your Resources Is: /nwn/run
+
 > Server: Running...
 
 > Server: Loading module "Freescape v2 CEP265".....................................................................................................
+
 > Server: Module loaded
+
 > I [04:43:27] [Events.cpp:161] NWNX_Events: Script 'mod_on_attack' subscribed to event 'NWNX_ON_START_COMBAT_ROUND_BEFORE'.
+
 > I [04:43:27] [Events.cpp:161] NWNX_Events: Script 'mod_on_examine' subscribed to event 'NWNX_ON_EXAMINE_OBJECT_BEFORE'.
+
 > I [04:43:27] [Events.cpp:161] NWNX_Events: Script 'mod_on_usefeat' subscribed to event 'NWNX_ON_USE_FEAT_BEFORE'.
+
 > I [04:43:27] [Events.cpp:161] NWNX_Events: Script 'mod_on_useitem' subscribed to event 'NWNX_ON_USE_ITEM_BEFORE'.
 
 

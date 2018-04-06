@@ -39,7 +39,7 @@ You can find the most up-to-date database script here: https://github.com/zunath
 
 The file name is "freescape-db.sql". Simply download this and open it up in SSMS.
 
-This script will create a database named "czs-db", build all the tables, and insert all of the data.
+This script will create a database named "freescape-db", build all the tables, and insert all of the data.
 
 It can take a few minutes to fully complete, so please be patient. Once complete you should see no errors in the Output tab of SSMS.
 

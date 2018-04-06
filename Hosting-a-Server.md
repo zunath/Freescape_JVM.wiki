@@ -57,11 +57,11 @@ Make sure your settings are configured correctly!
 
 **Copy the JAR files**
 
-You will find a bunch of libraries used by CZS in the "lib" folder of the repository. You need to copy these to the "jvm" folder you created earlier.
+You will find a bunch of libraries used by Freescape in the "lib" folder of the repository. You need to copy these to the "jvm" folder you created earlier.
 
-Additionally, you need to compile the code from source. By default, building the code will generate a CZS.jar file in the C:/nwn-ee/jvm directory. If you're on Linux, this could end up in a different place. Make sure you check the Project Structure settings in IntelliJ if you can't find where the file is going.
+Additionally, you need to compile the code from source. By default, building the code will generate a Freescape.jar file in the C:/nwn-ee/jvm directory. If you're on Linux, this could end up in a different place. Make sure you check the Project Structure settings in IntelliJ if you can't find where the file is going.
 
-Once CZS.jar has been compiled you simply need to copy it to your "jvm" folder as well.
+Once Freescape.jar has been compiled you simply need to copy it to your "jvm" folder as well.
 
 **Run the server**
 
